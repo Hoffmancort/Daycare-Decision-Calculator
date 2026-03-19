@@ -1,0 +1,162 @@
+{
+  "household": {
+    "filing_status": "married_filing_jointly",
+    "state": "TX",
+    "number_of_children": 1,
+    "child_ages": [
+      1
+    ],
+    "years_to_model": 3,
+    "inflation_rate": 0.03,
+    "tax_mode": "detailed",
+    "tax_year": 2026
+  },
+  "tax_settings": {
+    "simple_federal_rate": 0.12,
+    "simple_state_rate": 0.05,
+    "simple_payroll_rate": 0.0765,
+    "taxable_income_adjustment": 0.0
+  },
+  "spouse_a": {
+    "name": "John",
+    "gross_annual_salary": 80000.0,
+    "bonus_variable_comp": 0.0,
+    "self_employment_income": 2500.0,
+    "annual_raise_assumption": 0.03,
+    "expected_promotion_bump_assumption": 0.08,
+    "promotion_year": 2,
+    "retirement_contribution_pct": 0.08,
+    "health_insurance_payroll_deduction": 3000.0,
+    "hsa_fsa_contributions": 3500.0,
+    "dependent_care_fsa_contribution": 2500.0,
+    "employer_retirement_match_pct": 0.5,
+    "employer_match_cap": 0.06,
+    "annual_employer_benefit_value_override": 0.0,
+    "is_self_employed": false,
+    "earned_income_override": null
+  },
+  "spouse_b": {
+    "name": "Debra",
+    "gross_annual_salary": 70000.0,
+    "bonus_variable_comp": 0.0,
+    "self_employment_income": 0.0,
+    "annual_raise_assumption": 0.03,
+    "expected_promotion_bump_assumption": 0.08,
+    "promotion_year": 2,
+    "retirement_contribution_pct": 0.09,
+    "health_insurance_payroll_deduction": 3000.0,
+    "hsa_fsa_contributions": 0.0,
+    "dependent_care_fsa_contribution": 0.0,
+    "employer_retirement_match_pct": 0.5,
+    "employer_match_cap": 0.06,
+    "annual_employer_benefit_value_override": 0.0,
+    "is_self_employed": false,
+    "earned_income_override": null
+  },
+  "childcare": {
+    "daycare_tuition_per_child": 0.0,
+    "registration_fees": 0.0,
+    "annual_supply_fees": 0.0,
+    "meal_fees": 0.0,
+    "transportation_cost": 0.0,
+    "late_fee_estimate": 0.0,
+    "backup_care_babysitter_cost": 0.0,
+    "school_break_summer_care_cost": 0.0,
+    "expected_childcare_inflation": 0.0,
+    "care_type": "daycare center",
+    "daycare_months_per_year": 0.0
+  },
+  "work_costs_a": {
+    "commute_miles_per_week": 100.0,
+    "commute_time_hours_per_week": 6.0,
+    "parking_tolls_transit": 0.0,
+    "work_wardrobe": 800.0,
+    "lunches_meals": 1800.0,
+    "licenses_dues": 400.0,
+    "extra_convenience_spending": 2000.0,
+    "extra_outsourced_household_services": 2500.0
+  },
+  "work_costs_b": {
+    "commute_miles_per_week": 100.0,
+    "commute_time_hours_per_week": 5.0,
+    "parking_tolls_transit": 0.0,
+    "work_wardrobe": 800.0,
+    "lunches_meals": 1200.0,
+    "licenses_dues": 0.0,
+    "extra_convenience_spending": 0.0,
+    "extra_outsourced_household_services": 0.0
+  },
+  "benefits": {
+    "family_health_insurance_cost_difference_if_leave": 0.0,
+    "pension_accrual_value": 0.0,
+    "stock_comp_bonus_value": 0.0,
+    "life_disability_insurance_value": 0.0,
+    "pto_value": 0.0,
+    "paid_parental_leave_value": 0.0,
+    "dependent_care_fsa_availability": false,
+    "other_employer_benefits": 0.0
+  },
+  "stay_home_values": {
+    "childcare_personally_provided_value": 6000.0,
+    "extra_household_labor_value": 3000.0,
+    "reduction_outsourced_cleaning": 1200.0,
+    "reduction_food_delivery_takeout": 1800.0,
+    "flexibility_emergency_coverage_value": 1000.0,
+    "custom_monthly_household_savings_if_stay_home": 250.0
+  },
+  "career_effects": {
+    "expected_reentry_wage_penalty_pct": 0.0,
+    "years_out_of_workforce": 0,
+    "probability_adjusted_promotion_loss": 0.0,
+    "skill_depreciation_penalty": 0.0,
+    "retirement_contribution_loss": 0.0,
+    "social_security_lifetime_earnings_impact_proxy": 0.0,
+    "custom_career_penalty_annual_amount": 0.0
+  },
+  "hybrid": {
+    "spouse_a_work_fraction": 0.6,
+    "spouse_b_work_fraction": 0.8,
+    "childcare_paid_fraction": 0.7,
+    "daycare_months": 10.0,
+    "spouse_a_earned_income_override": null,
+    "spouse_b_earned_income_override": null
+  },
+  "non_financial": {
+    "ratings": {
+      "A": {
+        "schedule_flexibility": 10,
+        "parental_stress": 6,
+        "career_satisfaction": 3,
+        "care_reliability": 7,
+        "child_development_preference": 3,
+        "family_preference": 10
+      },
+      "B": {
+        "schedule_flexibility": 10,
+        "parental_stress": 3,
+        "career_satisfaction": 6,
+        "care_reliability": 10,
+        "child_development_preference": 10,
+        "family_preference": 10
+      },
+      "C": {
+        "schedule_flexibility": 7,
+        "parental_stress": 6,
+        "career_satisfaction": 5,
+        "care_reliability": 5,
+        "child_development_preference": 5,
+        "family_preference": 5
+      },
+      "D": {
+        "schedule_flexibility": 6,
+        "parental_stress": 6,
+        "career_satisfaction": 5,
+        "care_reliability": 5,
+        "child_development_preference": 5,
+        "family_preference": 5
+      }
+    },
+    "enable_blended_score": false,
+    "financial_weight": 0.7
+  }
+}
